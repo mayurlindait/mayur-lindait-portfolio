@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1200">
+      <defs>
+        <radialGradient id="g" cx="70%" cy="30%" r="80%"><stop offset="0" stop-color="#d9ff42" stop-opacity=".32"/><stop offset="1" stop-color="#090909" stop-opacity="0"/></radialGradient>
+      </defs>
+      <rect width="1600" height="1200" fill="#0b0b0b"/>
+      <rect width="1600" height="1200" fill="url(#g)"/>
+      <ellipse cx="1080" cy="520" rx="500" ry="360" fill="none" stroke="#d9ff42" stroke-opacity=".22" stroke-width="2" transform="rotate(-18 1080 520)"/>
+      <ellipse cx="1080" cy="520" rx="360" ry="520" fill="none" stroke="#fff" stroke-opacity=".08" stroke-width="2" transform="rotate(28 1080 520)"/>
+      <text x="100" y="120" fill="#777" font-family="Arial,sans-serif" font-size="28" letter-spacing="7">01 / MAYUR LINDAIT</text>
+      <text x="100" y="920" fill="#f5f3ef" font-family="Arial,sans-serif" font-size="92" font-weight="800" letter-spacing="-4">INTEGRATED</text>
+      <text x="100" y="985" fill="#d9ff42" font-family="Arial,sans-serif" font-size="24" letter-spacing="6">PROJECT COVER — REPLACE WITH REAL ARTWORK</text>
+    </svg>
